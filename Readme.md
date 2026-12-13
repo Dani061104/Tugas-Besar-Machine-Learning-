@@ -12,6 +12,10 @@
   <img src="https://img.shields.io/badge/Google%20Colab-Notebook-F9AB00?logo=googlecolab&logoColor=white">
 </p>
 
+## Di susun oleh :
+
+Dani Anggana Ramadhan (202343501610)
+
 ## Tentang Proyek
 
 Proyek ini merupakan Tugas Besar mata kuliah Machine Learning yang dikembangkan untuk membantu perusahaan e-commerce dan logistik memprediksi keterlambatan pengiriman paket. Model dilatih menggunakan dataset E-Commerce Shipping Data dari Kaggle dengan metodologi CRISP-DM. Pengguna cukup memasukkan data pengiriman, lalu sistem menampilkan prediksi apakah paket akan tiba tepat waktu atau terlambat beserta tingkat keyakinannya.
