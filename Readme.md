@@ -1,5 +1,6 @@
-Prediksi Keterlambatan Pengiriman Paket E-Commerce
+📦 Prediksi Keterlambatan Pengiriman Paket
 
-Tugas Besar Mata Kuliah Machine Learning Program Studi Teknik Informatika, Fakultas Teknik dan Ilmu Komputer Universitas Indraprasta PGRI (UNINDRA)
+Aplikasi berbasis web untuk memprediksi apakah paket e-commerce akan tiba tepat waktu atau terlambat secara cepat, akurat, dan mudah digunakan.
+Tentang Proyek
 
-Disusun oleh: Dani Anggana Ramadhan (202343501610)
+Proyek ini merupakan Tugas Besar mata kuliah Machine Learning yang dikembangkan untuk membantu perusahaan e-commerce dan logistik memprediksi keterlambatan pengiriman paket. Model dilatih menggunakan dataset E-Commerce Shipping Data dari Kaggle dengan metodologi CRISP-DM. Pengguna cukup memasukkan data pengiriman, lalu sistem menampilkan prediksi apakah paket akan tiba tepat waktu atau terlambat beserta tingkat keyakinannya.
