@@ -15,8 +15,6 @@
 ## Di susun oleh :
 
 Dani Anggana Ramadhan (202343501610) – Kelas R7U  
-Program Studi Teknik Informatika, Fakultas Teknik dan Ilmu Komputer  
-Universitas Indraprasta PGRI (UNINDRA)
 
 ## Tentang Proyek
 
