@@ -22,6 +22,57 @@ Universitas Indraprasta PGRI (UNINDRA)
 
 Proyek ini merupakan Tugas Besar mata kuliah Machine Learning yang dikembangkan untuk membantu perusahaan e-commerce dan logistik memprediksi keterlambatan pengiriman paket. Model dilatih di Google Colab menggunakan dataset E-Commerce Shipping Data dari Kaggle dengan metodologi CRISP-DM. Pengguna cukup memasukkan data pengiriman, lalu sistem menampilkan prediksi apakah paket akan tiba tepat waktu atau terlambat beserta probabilitasnya.
 
+## Target Aplikasi
+
+Sesuai catatan Tugas Besar Part 3, aplikasi minimal memiliki **User Interface** dan **model sudah masuk ke dalam source code**.
+
+| Target | Status | Bukti |
+|---|:---:|---|
+| Aplikasi memiliki User Interface | ✅ | Aplikasi web Streamlit dengan form input, hasil prediksi, upload CSV, dan halaman informasi model (lihat gambar di bawah) |
+| Model sudah masuk ke dalam source code | ✅ | File `model_machine_learning.pth` berada di repositori ini dan dimuat langsung oleh `app.py` |
+
+Potongan kode di `app.py` yang memuat model:
+
+```python
+MODEL_PATH = Path(__file__).parent / "model_machine_learning.pth"
+
+@st.cache_resource
+def muat_model():
+    return joblib.load(MODEL_PATH)
+```
+
+## Tampilan Aplikasi
+
+### 1. Prediksi Satu Paket – hasil Berisiko Terlambat
+
+Input diskon 10% dan berat 1.500 g menghasilkan prediksi **Berisiko Terlambat**.
+
+<p align="center">
+  <img src="screenshots/prediksi-terlambat.png" alt="Prediksi berisiko terlambat" width="850">
+</p>
+
+### 2. Prediksi Satu Paket – hasil Tepat Waktu
+
+Dengan diskon 5% dan berat 4.500 g, model memprediksi paket **Tepat Waktu** (probabilitas terlambat 32,0%).
+
+<p align="center">
+  <img src="screenshots/prediksi-tepat-waktu.png" alt="Prediksi tepat waktu" width="850">
+</p>
+
+### 3. Prediksi Banyak Paket dari File CSV
+
+<p align="center">
+  <img src="screenshots/prediksi-csv.png" alt="Prediksi banyak paket dari CSV" width="850">
+</p>
+
+### 4. Tentang Model
+
+Menampilkan hasil evaluasi ketiga model, grafik feature importance, dan parameter Random Forest.
+
+<p align="center">
+  <img src="screenshots/tentang-model.png" alt="Halaman tentang model" width="850">
+</p>
+
 ## Fitur Aplikasi
 
 ### Prediksi Satu Paket
@@ -72,6 +123,7 @@ Random Forest dipilih karena gap akurasi latih-uji kecil (≤ 0,05) dan akurasi 
 ├── app.py                        # aplikasi Streamlit (user interface)
 ├── model_machine_learning.pth    # model Random Forest hasil training di Google Colab
 ├── requirements.txt              # daftar library
+├── screenshots/                  # gambar tampilan aplikasi untuk README
 └── Readme.md
 ```
 
